@@ -1,0 +1,6 @@
+{
+  "name": "ระบบส่งงานวิชาการออนไลน์",
+  "description": "ระบบส่งงานวิชาการออนไลน์ โรงเรียนเตรียมอุดมศึกษาสุวรรณภูมิ พร้อมระบบจัดการผู้ใช้งาน โปรไฟล์ส่วนตัว และสายอนุมัติเอกสาร",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
